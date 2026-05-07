@@ -1,0 +1,24 @@
+[project]
+name = "llmwiki"
+version = "0.1.0"
+description = "LLM-maintained persistent knowledge base wiki"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.0",
+    "anthropic>=0.39",
+    "openai>=1.50",
+    "pydantic>=2.0",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+llmwiki = "llmwiki.cli:app"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
